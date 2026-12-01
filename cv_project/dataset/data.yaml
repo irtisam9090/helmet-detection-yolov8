@@ -1,0 +1,21 @@
+# YOLOv8 dataset configuration - Safety Helmet Detection
+#
+# path  : root folder of the dataset. All other paths below are relative to it.
+#         (Colab + Drive location; change it if your Drive folder is different)
+# train : sub-folder with training images (70%). The model learns from these.
+# val   : sub-folder with validation images (20%). Used during training to
+#         pick best.pt and to measure progress after every epoch.
+# test  : sub-folder with test images (10%). Never seen in training; used for
+#         the final, unbiased evaluation and for inference demos.
+# names : class_id -> class_name mapping. IDs must match the first number in
+#         every YOLO label .txt file (0 = helmet, 1 = no_helmet, 2 = person).
+
+path: /content/drive/MyDrive/cv_project/dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: helmet
+  1: no_helmet
+ 

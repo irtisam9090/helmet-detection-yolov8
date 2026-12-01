@@ -1,0 +1,14 @@
+names:
+
+- With Helmet
+- Without Helmet
+nc: 2
+roboflow:
+  license: CC BY 4.0
+  project: helmet-detection-2cu9l
+  url: https://universe.roboflow.com/aju57/helmet-detection-2cu9l/dataset/1
+  version: 1
+  workspace: aju57
+test: ../test/images
+train: ../train/images
+val: ../valid/images
