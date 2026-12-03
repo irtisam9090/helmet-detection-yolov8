@@ -1,3 +1,8 @@
 ﻿.venv/
 venv/
 __pycache__/
+*.mp4
+*.avi
+*.pt
+*.onnx
+cv_project/runs/
